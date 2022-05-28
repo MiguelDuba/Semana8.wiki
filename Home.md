@@ -1,1 +1,5 @@
-Welcome to the Semana8 wiki!
+# PRUEBAS EXPLORATORIAS
+
+## Semana 1
+
+### [Pruebas Exploratorias](Pruebas-Exploratorias)
