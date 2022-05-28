@@ -1,7 +1,7 @@
 <table>
 	<tbody>
 		<tr>
-			<td colspan="2" align="center"><b>PRUEBAS EXPLORATORIAS</b></td>
+			<td colspan="2" align="center"><b>PRUEBAS EXPLORATORIAS SEMANA 1</b></td>
 		</tr>
 		<tr>
 			<td><b>Aplicación bajo pruebas (APB)</b></td>
