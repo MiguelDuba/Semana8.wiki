@@ -1,6 +1,8 @@
-# PRUEBAS EXPLORATORIAS
+# ENTREGA FINAL
 
-## Semana 1
+## PRUEBAS EXPLORATORIAS: Semana 1
+
+El inventario de pruebas exploratorias se encuentra a continuación:
 
 ### [Pruebas Exploratorias](Pruebas-Exploratorias)
 
@@ -13,3 +15,13 @@ Varias de las incidencias encontradas se añadieron al registro de incidencias J
   * correo: smayav@outlook.com
   * Usuario: UsuarioPrueba 
   * Contraseña: UsuarioPrueba
+
+## Estrategia de pruebas:
+
+El documento de la Estrategia de pruebas se encuentra en el siguiente enlace:
+* https://docs.google.com/document/d/1qBG1TP9mcvKfpbP6F4493yLEyq8ryiz_cAZ8Dy6yADU
+
+## Video:
+
+El video se encuentra en el siguiente enlace:
+* 
