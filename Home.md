@@ -24,4 +24,4 @@ El documento de la Estrategia de pruebas se encuentra en el siguiente enlace:
 ## Video:
 
 El video se encuentra en el siguiente enlace:
-* 
+* https://youtu.be/MdFhSu9olSw
